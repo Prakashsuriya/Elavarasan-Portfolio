@@ -133,8 +133,8 @@ const contacts: Array<{
   {
     icon: Globe2,
     label: "Website",
-    value: "www.reallygreatsite.com",
-    href: "https://www.reallygreatsite.com",
+    value: "elavarasan-portfolio-nu.vercel.app",
+    href: "https://elavarasan-portfolio-nu.vercel.app",
     external: true,
   },
   {
@@ -619,7 +619,7 @@ export default function Home() {
                   fill
                   priority
                   sizes="(min-width: 1024px) 45vw, 100vw"
-                  src="/medical-hologram-hero.gif"
+                  src="/hero-background.gif"
                   unoptimized
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/50 via-transparent to-cyan-300/10" />
@@ -874,7 +874,7 @@ export default function Home() {
                       <span className="block text-xs uppercase tracking-[0.25em] text-slate-500 dark:text-slate-400">
                         {label}
                       </span>
-                      <span className="mt-1 block font-semibold text-slate-950 dark:text-white">{value}</span>
+                      <span className="mt-1 block font-semibold break-all text-slate-950 dark:text-white">{value}</span>
                     </span>
                   </a>
                 ))}
